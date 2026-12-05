@@ -55,7 +55,7 @@
     "chokidar": "6.0.0",
     "docsify-cli": "5.0.0",
     "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
