@@ -61,7 +61,7 @@
     "jest-environment-jsdom": "30.5.2",
     "ncp": "2.0.0",
     "npm-run-all2": "9.1.0",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "prettier": "3.10.1",
     "rimraf": "6.1.4",
     "rollup": "4.68.8",
