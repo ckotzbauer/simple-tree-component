@@ -64,7 +64,7 @@
     "postcss": "8.5.35",
     "prettier": "3.10.3",
     "rimraf": "6.1.6",
-    "rollup": "5.0.0",
+    "rollup": "5.2.1",
     "sass": "2.3.0",
     "terser": "5.51.4",
     "ts-jest": "29.4.15",
